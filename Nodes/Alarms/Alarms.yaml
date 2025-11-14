@@ -1,0 +1,313 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: ExclusiveLevelAlarm
+  Id: g=3e82724f8ee1b5c5e9093d47da4a0fe0
+  Type: ExclusiveLevelAlarmController
+  Children:
+  - Name: HighHighLimit
+    Id: g=e26f753bde673b5da388540c6428bae4
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 90.0
+  - Name: HighLimit
+    Id: g=9ad56355c7a1180a4787fc500f8250b3
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 80.0
+  - Name: LowLimit
+    Id: g=191a196aa07ebda6eba3cc733aad7304
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 20.0
+  - Name: LowLowLimit
+    Id: g=d8acedaf09eed5e005875aacf3cb7489
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 10.0
+  - Name: InputValue
+    Id: g=4d1dee2ff4615222082859c8f6ce71f7
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=b1866b610f4ed23284c469ba76458b7c
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Variable1"
+      Children:
+      - Name: Mode
+        Id: g=8814811b7d7f12ecbfcec9128efa23a8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=41035f33f02bb5900e973bfc5e251d42
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=13;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=2cc53afc246182773f4e9950f9152c07
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: HighHighStateMessage
+      Id: g=7e9085481414574e7398e60fb82c77ad
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: StringFormatter1
+        Id: g=1c2f8f95dbe8e38a75d707534c62199e
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=65c87988c902cde6a460035b611f631e
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"LocaleId":"en-US","Text":"Limit: {0}. Value at Trip: {1}"}
+        - Name: ns=2;Source0
+          Id: g=5244bb3c8ef61c62c0767e7b0ed06c3b
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=de7d93c3b86456d4e332a70083fa76cb
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../HighHighLimit"
+            Children:
+            - Name: IsPull
+              Id: g=0c5de3d64acf4f34bdf472224e3e6eec
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=a07257a1ca29da4abfe036fb79283f58
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+        - Name: ns=2;Source1
+          Id: g=9fe144c39ad3c87c6a257c2ae5411cff
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=802925548572cfbe610f33ca59d6fb7a
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../InputValue"
+            Children:
+            - Name: IsPull
+              Id: g=19ee0fde80807c706d6e8a5cd4fe4d16
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+    - Name: HighStateMessage
+      Id: g=1f9e85aff43f2cdab069fbd16645cba3
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: StringFormatter1
+        Id: g=a750de61a0eb81d4abf4f0460c5dd919
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=3fb0a0eca700bed299969da6abf4c37a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"LocaleId":"en-US","Text":"Limit: {0}. Value at Trip: {1}"}
+        - Name: ns=2;Source0
+          Id: g=9927f0aaa7668fc83cfcf2f047bc091b
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=68c18c4deded23d92ca7495707e82307
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../HighLimit"
+            Children:
+            - Name: IsPull
+              Id: g=e14897c8122a656395697f773b86e8c9
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=7fe755b4567b4fcac9192928fd42b79e
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+        - Name: ns=2;Source1
+          Id: g=01b686bd8cda1bf69e9a68b87859b23f
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=adffd8defe9a81bd25615a67611ef9a0
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../InputValue"
+            Children:
+            - Name: IsPull
+              Id: g=993ffc96753dd4a45a0506ecb3871dcb
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+    - Name: LowStateMessage
+      Id: g=373e1da0d27cfad5e07c06a583350d08
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: StringFormatter1
+        Id: g=d8e22cc93932616de6523540e259bc2a
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=c3be15282baf890690c19d806621d6b3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"LocaleId":"en-US","Text":"Limit: {0}. Value at Trip: {1}"}
+        - Name: ns=2;Source0
+          Id: g=80edfd60a0e812a6937003c262839609
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=7e0a94268573b05c31a92a168cc37119
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../LowLimit"
+            Children:
+            - Name: IsPull
+              Id: g=33af410c4e46b6b710c8f33680e7ec8a
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=fb67d452318a4a2491ba0d21d5b95be1
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+        - Name: ns=2;Source1
+          Id: g=baada54a9ce30bb34d090ab3051e3852
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e15ea2c565738b355da442d5a3020a52
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../InputValue"
+            Children:
+            - Name: IsPull
+              Id: g=f15e8be01beea732119f23dd846e5a7f
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+    - Name: LowLowStateMessage
+      Id: g=8a04407c150b5b553c2575edc77f49d6
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: StringFormatter1
+        Id: g=f73b63a73567c76b7176f53fa13591d3
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=3e86db2da48737b6b4b19f407376b7d0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"LocaleId":"en-US","Text":"Limit: {0}. Value at Trip: {1}"}
+        - Name: ns=2;Source0
+          Id: g=bba2197b67fe258636851098d9219234
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=6eb73069413a5240c16bd0c11014f70a
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../LowLowLimit"
+            Children:
+            - Name: IsPull
+              Id: g=580de540da989c33ab22666ddb133e20
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=fa47f20e2b8b301fcab7fcceee1b38a2
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+        - Name: ns=2;Source1
+          Id: g=4a0221f4f27fdcf5998b5fa908cc8898
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=22077d8374962cdcc62d84b97613e59e
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../InputValue"
+            Children:
+            - Name: IsPull
+              Id: g=d8a84bd663fc85f4b5790d5c87bb96aa
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+  - Name: AutoConfirm
+    Id: g=486c6349a6878b9e3e86cce9fcdf5c06
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
